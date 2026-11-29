@@ -19,3 +19,6 @@ Thumbs.db
 
 # MISC
 .DS_Store
+
+# Obsidian vault settings
+.obsidian/

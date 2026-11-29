@@ -1,0 +1,88 @@
+{{- /*
+    Evidence grid: shows screenshots side by side, each linking to the full-size image.
+    Usage, one image per line as "path | caption":
+    {{< evidence-grid >}}
+    /assets/articles/slug/shot-1.png | Caption one
+    /assets/articles/slug/shot-2.png | Caption two
+    {{< /evidence-grid >}}
+*/ -}}
+{{- $items := slice -}}
+{{- range split (trim .Inner "\n ") "\n" -}}
+    {{- $line := trim . " " -}}
+    {{- if $line -}}
+        {{- $parts := split $line "|" -}}
+        {{- $src := trim (index $parts 0) " " -}}
+        {{- $caption := "" -}}
+        {{- if gt (len $parts) 1 -}}{{- $caption = trim (index $parts 1) " " -}}{{- end -}}
+        {{- $items = $items | append (dict "src" $src "caption" $caption) -}}
+    {{- end -}}
+{{- end -}}
+{{- if not (.Page.Scratch.Get "evidenceGridStyles") -}}
+{{- .Page.Scratch.Set "evidenceGridStyles" true -}}
+<style>
+    .evidence-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        align-items: start;
+        margin: 2rem 0;
+    }
+
+    @media (min-width: 640px) {
+        .evidence-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    .evidence-grid figure {
+        margin: 0;
+        border: 1px solid #e5e7eb;
+        border-radius: 0.5rem;
+        background-color: #f9fafb;
+        overflow: hidden;
+    }
+
+    .evidence-grid a {
+        display: block;
+    }
+
+    .evidence-grid img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .evidence-grid figcaption {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.8125rem;
+        line-height: 1.4;
+        color: #6b7280;
+        border-top: 1px solid #e5e7eb;
+    }
+
+    @media (prefers-color-scheme: dark) {
+        .evidence-grid figure {
+            border-color: #374151 !important;
+            background-color: #111827 !important;
+        }
+
+        .evidence-grid figcaption {
+            color: #9ca3af !important;
+            border-top-color: #374151 !important;
+        }
+    }
+</style>
+{{- end }}
+{{ with $items }}
+<div class="evidence-grid">
+    {{- range . }}
+    <figure>
+        <a href="{{ .src }}" target="_blank" rel="noopener noreferrer"><img src="{{ .src }}" alt="{{ .caption }}" loading="lazy"></a>
+        {{- with .caption }}
+        <figcaption>{{ . }}</figcaption>
+        {{- end }}
+    </figure>
+    {{- end }}
+</div>
+{{ end }}
