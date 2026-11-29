@@ -42,7 +42,7 @@ Afghanistan trends every year multiple times and the article is a result of the 
 /assets/articles/whereismyname-ethnicity-faith-and-talal-asad/laleh-osmany-thread.png | Laleh Osmany's clarifying thread regarding the El País article
 {{< /evidence-grid >}}
 
-It is beneficial to ask who benefits from this and who is on the losing end here. Here are some replies under Musk's viral repost of the now deleted Daily Mail article:
+Went through some of the replies under Musk's viral retweet of the now deleted Daily Mail article. It is beneficial to ask who benefits from this and who is on the losing end here. Elon's retweet has 6.7 million views and Laleh Osmany's clarification threads got a fraction of it. 
 
 {{< evidence-grid >}}
 /assets/articles/whereismyname-ethnicity-faith-and-talal-asad/reply-1.png | Reply under Musk's repost
@@ -53,6 +53,7 @@ It is beneficial to ask who benefits from this and who is on the losing end here
 /assets/articles/whereismyname-ethnicity-faith-and-talal-asad/reply-6.png | Reply under Musk's repost: "Let's bring in a million of them!"
 {{< /evidence-grid >}}
 
-Elon's retweet has 6.7 million views and Laleh Osmany's clarification threads got a fraction of it. It's rather ironic how oppression in one corner of the world is used to justify hostility in another; "liberal women", "white liberals", "American liberal women", "does not belong in Western society". It's comically tragic how it became justifiable to a community to go against "white liberal women" in their own society trying to oppose a version of that in Afghanistan; "brown liberal women" perhaps? The attack here does not even mention Afghan women. They turn to Muslims, to women in America and immigrants.
+It's rather ironic how oppression in one corner of the world is used to justify hostility in another; "liberal women", "white liberals", "American liberal women", "does not belong in Western society". It's comically tragic how it became justifiable to a community to go against "white liberal women" in their own society trying to oppose a version of that in Afghanistan; "brown liberal women" perhaps? The attack here does not even mention Afghan women. They turn to Muslims, to women in America and immigrants.
+
 
 Afghanistan is the poster child for "West = liberty and Islam = oppression", doesn't matter if tribal Afghans have their own culture predating Islam. The oversimplification is intentional. Talal Asad argued in 1973 that Western images of non-European societies are always simpler than reality, and what matters is the direction in which the simplification occurs. Here, a story about a regime became a story about a religion. The West needs Afghanistan to legitimize its position as the benevolent other and that is why it took the US 20 years to replace the Taliban with the Taliban.
